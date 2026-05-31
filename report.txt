@@ -1,0 +1,127 @@
+1. Размер датасета
+(22660, 14)
+
+2. Информация о типах данных
+<class 'pandas.DataFrame'>
+RangeIndex: 22660 entries, 0 to 22659
+Data columns (total 14 columns):
+ #   Column           Non-Null Count  Dtype  
+---  ------           --------------  -----  
+ 0   Unnamed: 0       22660 non-null  int64  
+ 1   Domain Code      22660 non-null  str    
+ 2   Domain           22660 non-null  str    
+ 3   Area Code (M49)  22660 non-null  int64  
+ 4   Area             22660 non-null  str    
+ 5   Element Code     22660 non-null  int64  
+ 6   Item Code (CPC)  22660 non-null  int64  
+ 7   Item             22660 non-null  str    
+ 8   Year             22660 non-null  int64  
+ 9   Unit             22660 non-null  str    
+ 10  Import           22660 non-null  float64
+ 11  Export           22660 non-null  float64
+ 12  Production       22660 non-null  float64
+ 13  Consumption      22660 non-null  float64
+dtypes: float64(4), int64(5), str(5)
+memory usage: 2.4 MB
+
+3. Количество пропусков по колонкам
+Unnamed: 0         0
+Domain Code        0
+Domain             0
+Area Code (M49)    0
+Area               0
+Element Code       0
+Item Code (CPC)    0
+Item               0
+Year               0
+Unit               0
+Import             0
+Export             0
+Production         0
+Consumption        0
+dtype: int64
+
+4. Статистика по счетным колонкам
+Колонка> среднее медиана отклонение
+Year> 2009.04; 2009.00; 8.81
+Import> 2891.40; 50.00; 23285.32
+Export > 3169.09; 1.00; 28371.87
+Production> 29049.95; 0.00; 489447.22
+Consumption> 28772.26; 78.88; 486243.17
+
+5. Частоты значений по категориальным колонкам
+Категориальная колонка: Domain Code
+Domain Code
+TCL    22660
+Name: count, dtype: int64
+
+Категориальная колонка: Domain
+Domain
+Crops and livestock products    22660
+Name: count, dtype: int64
+
+Категориальная колонка: Area Code (M49)
+Area Code (M49)
+554    161
+458    155
+705    155
+528    153
+144    153
+      ... 
+58      39
+232     30
+570     30
+520     27
+140     26
+Name: count, Length: 199, dtype: int64
+
+Категориальная колонка: Area
+Area
+New Zealand                     161
+Malaysia                        155
+Slovenia                        155
+Netherlands (Kingdom of the)    153
+Sri Lanka                       153
+                               ... 
+Belgium-Luxembourg               39
+Eritrea                          30
+Niue                             30
+Nauru                            27
+Central African Republic         26
+Name: count, Length: 199, dtype: int64
+
+Категориальная колонка: Element Code
+Element Code
+5610    22660
+Name: count, dtype: int64
+
+Категориальная колонка: Item Code (CPC)
+Item Code (CPC)
+1651    2825
+1652    2626
+1654    2588
+1655    2563
+1653    2534
+1657    2506
+1656    2417
+1658    2361
+1231    2240
+Name: count, dtype: int64
+
+Категориальная колонка: Item
+Item
+Pepper (Piper spp.), raw                                                     2825
+Chillies and peppers, dry (Capsicum spp., Pimenta spp.), raw                 2626
+Anise, badian, coriander, cumin, caraway, fennel and juniper berries, raw    2588
+Cinnamon and cinnamon-tree flowers, raw                                      2563
+Nutmeg, mace, cardamoms, raw                                                 2534
+Ginger, raw                                                                  2506
+Cloves (whole stems), raw                                                    2417
+Vanilla, raw                                                                 2361
+Chillies and peppers, green (Capsicum spp. and Pimenta spp.)                 2240
+Name: count, dtype: int64
+
+Категориальная колонка: Unit
+Unit
+t    22660
+Name: count, dtype: int64
